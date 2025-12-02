@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 
-const API_BASE_URL = "https://6919a9df9ccba073ee9392b1.mockapi.io/api";
+const API_BASE_URL = "https://6919a9df9ccba073ee9392b1.mockapi.io";
 const RESOURCE = "items";
 const API = `${API_BASE_URL}/${RESOURCE}`;
 
